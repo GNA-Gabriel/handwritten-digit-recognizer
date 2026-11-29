@@ -4,3 +4,4 @@ scikit-learn
 tensorflow
 pillow
 jupyter
+scipy
